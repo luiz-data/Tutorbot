@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables — NUNCA commitar chaves reais
+.env
+
+# ChromaDB — dados locais, não versionados
+data/chroma/
+
+# PDFs — direitos autorais
+data/pdfs/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# MkDocs
+site/
+
+# Logs
+*.log

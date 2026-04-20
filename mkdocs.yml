@@ -1,0 +1,22 @@
+site_name: TutorBot
+site_description: >
+  Chatbot educacional sobre Engenharia de Dados com RAG, guard de escopo
+  e streaming SSE. Stack: FastAPI · ChromaDB · Anthropic Claude · Voyage AI.
+theme:
+  name: material
+  language: pt
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Início: index.md
+  - Guias:
+      - Início Rápido: guides/quickstart.md
+      - Configuração: guides/configuration.md
+  - API:
+      - Endpoints: api/endpoints.md
